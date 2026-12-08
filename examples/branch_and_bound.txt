@@ -1,0 +1,9 @@
+WITHOUT PRUNING
+Completed candidate schedules: 64
+Pruned branches: 0
+Elapsed seconds: 0.00477
+WITH BRANCH AND BOUND
+Completed candidate schedules: 25
+Pruned branches: 27
+Elapsed seconds: 0.00269
+Same exact top 3: True

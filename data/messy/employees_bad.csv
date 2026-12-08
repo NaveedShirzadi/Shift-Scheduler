@@ -1,0 +1,5 @@
+id,name,roles,available_start,available_end,max_hours,days_available,max_weekly_hours,hours_already_worked,desired_weekly_hours,avoid_mornings,avoid_days,waive_meal
+1,Daniel,cook,09:00,17:00,8,Mon,48,5,15,no,,no
+1,Ana,cook|cashier,11:00,19:00,8,Tue,48,0,20,no,,no
+3,Ben,cashier,12:15,20:00,8,Mon,48,0,20,no,,no
+4,Sofia,drive_thru,09:00,15:00,0,Mon,48,0,20,no,,no

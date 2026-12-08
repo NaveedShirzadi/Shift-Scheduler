@@ -1,0 +1,12 @@
+{
+  "overtime_weight": 0.4,
+  "short_weight": 0.2,
+  "desired_weight": 0.1,
+  "preferences_weight": 0.3,
+  "overtime_reference_hours": 10.0,
+  "short_reference_count": 5.0,
+  "desired_reference_hours": 20.0,
+  "preferences_reference_count": 5.0,
+  "overtime_threshold": 40.0,
+  "short_shift_below_hours": 3.0
+}

@@ -1,0 +1,9 @@
+Search: EXHAUSTIVE SHIFT CHOICES (verify break alternatives separately)
+Visited nodes: 16
+Completed candidate schedules: 0
+Valid completed schedules: 0
+Pruned branches: 0
+Elapsed seconds: 0.00016
+Info: No valid schedule meets all constraints and covered breaks
+Ranking: one representative per distinct score (manager view)
+Only 0 distinct penalty scores found. Ties are never altered to manufacture differences.

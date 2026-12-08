@@ -1,0 +1,17 @@
+id,name,roles,available_start,available_end,max_hours,days_available,max_weekly_hours,hours_already_worked,desired_weekly_hours,avoid_mornings,avoid_days,waive_meal
+1,Daniel,cook,09:00,17:00,8,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,12,24,no,,no
+2,Ana,cook|cashier,11:00,19:00,8,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,14,26,no,Sun,no
+3,Ben,cashier,12:00,20:00,8,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,16,28,no,,no
+4,Sofia,drive_thru|cashier,09:00,15:00,6,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,18,30,no,,no
+5,Carlos,cook,13:00,21:00,8,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,20,32,yes,,no
+6,Emily,cashier|drive_thru,09:00,15:00,6,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,12,24,no,,no
+7,Michael,cook|cashier,15:00,21:00,6,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,14,26,no,,no
+8,Jessica,drive_thru|cashier,11:00,19:00,8,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,16,28,yes,,no
+9,Olivia,cook,09:00,18:00,8,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,18,30,no,Sun,no
+10,Noah,cashier,09:00,18:00,8,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,20,32,no,Sun,no
+11,Liam,drive_thru,09:00,18:00,8,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,12,24,no,,no
+12,Mia,cook|cashier,09:00,18:00,8,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,14,26,no,,no
+13,Grace,cashier|drive_thru,09:00,18:00,8,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,16,28,no,,no
+14,Ethan,cook,10:00,20:00,8,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,18,30,no,,no
+15,Zoe,drive_thru,10:00,20:00,8,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,20,32,yes,,no
+16,Leo,cook|cashier|drive_thru,09:00,20:00,8,Mon|Tue|Wed|Thu|Fri|Sat|Sun,50,12,24,no,,no

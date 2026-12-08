@@ -1,0 +1,30 @@
+Search: LIMITED / BEST FOUND
+Visited nodes: 755
+Completed candidate schedules: 143
+Valid completed schedules: 92
+Pruned branches: 0
+Elapsed seconds: 3.78464
+Selection: Diverse options chosen from 19 unique complete schedules found across 5 limited searches. At least 24 half-hour coverage blocks and at least 1 score point differ between every pair. The three options are ranked by actual penalties, but are NOT the literal three lowest scores without the diversity rule.
+  Difference # 1 vs # 2: 549 of 896 half-hour coverage assignments change
+  Difference # 1 vs # 3: 604 of 896 half-hour coverage assignments change
+  Difference # 2 vs # 3: 583 of 896 half-hour coverage assignments change
+Ranking: one representative per distinct score (manager view)
+
+OPTION #1 - RECOMMENDED
+Penalty score 38.00 (lower is better)
+  Overtime: 0 h -> 0.00 points
+  Short shifts (<3h): 1 -> 4.00 points
+  Mean desired-hours gap: 8 h -> 4.00 points
+  Preference violations: 6 -> 30.00 points
+OPTION #2
+Penalty score 44.00 (lower is better)
+  Overtime: 0 h -> 0.00 points
+  Short shifts (<3h): 4 -> 16.00 points
+  Mean desired-hours gap: 8 h -> 4.00 points
+  Preference violations: 4 -> 24.00 points
+OPTION #3
+Penalty score 47.90 (lower is better)
+  Overtime: 0 h -> 0.00 points
+  Short shifts (<3h): 5 -> 20.00 points
+  Mean desired-hours gap: 7.8 h -> 3.90 points
+  Preference violations: 4 -> 24.00 points

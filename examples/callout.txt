@@ -1,0 +1,8 @@
+CORE 2 - CALLOUT REPAIR
+Employee calling out: Ethan (ID 6), Wed 07:00-23:00
+Affected half-hour coverage blocks: 16
+Repair nodes searched: 81
+Replacement found. Best repair found under search limit.
+Coverage changes on Wed:
+  cook 11:00-15:00: Ethan -> Daniel
+  cook 19:00-23:00: Ethan -> Carlos

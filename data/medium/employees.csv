@@ -1,0 +1,5 @@
+id,name,roles,available_start,available_end,max_hours,days_available,max_weekly_hours,hours_already_worked,desired_weekly_hours,avoid_mornings,avoid_days,waive_meal
+1,Alex,cook,09:00,18:00,8,Mon|Tue|Wed,55,28,40,no,,no
+2,Jo,cook,09:00,18:00,8,Mon|Tue|Wed,55,35,40,no,,no
+3,Maria,cook,09:00,18:00,8,Mon|Tue|Wed,55,39,40,no,,no
+4,Chris,cook,09:00,18:00,8,Mon|Tue|Wed,55,40,40,no,,no

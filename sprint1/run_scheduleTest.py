@@ -11,9 +11,8 @@ def runFromCsv(csvFile, openTime, closeTime, roleList):
 if __name__ == "__main__":
     # Role names must match the CSV spelling exactly: "cook", "cashier", "drive_thru"
     needs = [
-        {"role": "cook",       "count": 2, "openInterval": 10, "closeInterval": 17},
-        {"role": "cashier",    "count": 1, "openInterval": 10, "closeInterval": 13},
-        {"role": "cashier",     "count": 2, "openInterval": 13, "closeInterval": 17},
+        {"role": "cook",       "count": 1, "openInterval": 10, "closeInterval": 17},
+        {"role": "cashier",    "count": 1, "openInterval": 10, "closeInterval": 17},
         {"role": "drive_thru", "count": 1, "openInterval": 10, "closeInterval": 17},
     ]
     runFromCsv("employee_list.csv", 10, 17, needs)
