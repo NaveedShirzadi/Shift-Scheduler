@@ -4,6 +4,10 @@
 
 Our COMP 490 Senior Design project helps restaurant managers make employee schedules. The program reads employee information and staffing needs from CSV files, checks scheduling rules, and creates possible schedules. It can also find replacement workers when an employee calls out.
 
+### Project Demo Video
+
+[Watch Our Restaurant Shift Scheduler Demo](https://drive.google.com/file/d/11hi58hrvRKwnRtYlq1oQO8ve8zk5epbM/view?usp=sharing)
+
 ## Project Features
 
 ### CORE 1: Build the Schedule
@@ -112,10 +116,6 @@ Our team divided responsibilities across Sprint 1 and Sprint 2:
 
 Completed in COMP 490: Daily and weekly scheduling, CSV input checks, ranked schedule options, Branch and Bound, meal-break coverage checks, and single-employee call-out repair.
 
-Planned for COMP 491: Improve performance on larger schedules, handle multiple call-outs, expand real-world scheduling rules, and consider adding a simple website or graphical interface.
+Planned for COMP 491: Improve performance on larger schedules, handle multiple call-outs, expand real-world scheduling rules, and improve the website or graphical interface.
 
 This is a classroom project and is not intended to replace real payroll or labor-law compliance software.
-
-## Project Video
-
-A short video walkthrough of the scheduler will be linked here after it is recorded.
